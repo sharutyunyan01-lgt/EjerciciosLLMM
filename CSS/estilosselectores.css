@@ -1,0 +1,29 @@
+header{
+    font-size:60px ;
+    color:rgb(9, 9, 153);
+}
+h2 + p {
+    font-size:48px;
+    color:rgb(138, 0, 0);
+}
+h1, footer{
+    font-size: 48px;
+    color:rgb(2, 2, 167);
+}
+section p {
+    font-size: 36px;
+    color:rgb(255, 145, 0);
+}
+main p {
+    font-size:24px;
+    color:rgb(14, 226, 14);
+}
+h2 + p {
+    font-size:48px;
+    color:rgb(138, 0, 0);
+}
+h3 ~ p {
+    font-size:412x;
+    color:rgb(138, 0, 0);
+}
+

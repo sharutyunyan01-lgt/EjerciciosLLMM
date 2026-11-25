@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<!--
+  EXAMEN UT2 · Formularios dentro de tablas
+  Escuelas Deportivas Municipales de Navalmoral de la Mata
+  Alumno/a: ______________________________
+  Completa los bloques marcados con TODO siguiendo el modelo de la sección 1
+  y las indicaciones del documento del examen.
+-->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ficha de inscripción en las Escuelas Deportivas Municipales de Navalmoral de la Mata">
+  <title>Inscripción · Escuelas Deportivas Municipales de Navalmoral de la Mata</title>
+
+  <!-- ESTILO PROPORCIONADO POR EL PROFESOR: NO ES NECESARIO MODIFICARLO -->
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #eef3ee;
+      color: #2b2b2b;
+      margin: 0;
+      padding: 20px;
+    }
+    header, footer {
+      text-align: center;
+    }
+    header h1 {
+      color: #1d5c3a;
+      margin-bottom: 4px;
+    }
+    header p {
+      margin-top: 0;
+      color: #555555;
+    }
+    table {
+      width: 900px;
+      margin: 0 auto;
+      border-collapse: collapse;
+      background-color: #ffffff;
+    }
+    caption {
+      font-size: 1.3em;
+      font-weight: bold;
+      padding: 10px;
+      color: #1d5c3a;
+    }
+    th, td {
+      border: 1px solid #a9c4b0;
+      padding: 8px;
+      vertical-align: top;
+    }
+    th {
+      background-color: #dcebdf;
+      text-align: left;
+      width: 22%;
+    }
+    th.seccion {
+      background-color: #1d5c3a;
+      color: #ffffff;
+      font-size: 1.1em;
+    }
+    tfoot td {
+      text-align: center;
+      background-color: #dcebdf;
+    }
+    input[type="text"], input[type="email"], input[type="tel"],
+    input[type="date"], select, textarea {
+      width: 95%;
+      padding: 4px;
+      font-family: inherit;
+    }
+    button {
+      padding: 8px 20px;
+      margin: 4px;
+      font-size: 1em;
+    }
+    footer {
+      margin-top: 20px;
+      font-size: 0.85em;
+      color: #555555;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Escuelas Deportivas Municipales</h1>
+    <p>Navalmoral de la Mata · Ficha de inscripción de deportistas</p>
+  </header>
+
+  <main>
+    <form action="#" method="post" enctype="multipart/form-data">
+      <table>
+        <caption>Inscripción · Temporada 2026/2027</caption>
+
+        <!-- ========== 1. DATOS DEL DEPORTISTA (SECCIÓN DE EJEMPLO, YA RESUELTA) ========== -->
+        <tbody>
+          <tr>
+            <th colspan="4" class="seccion">1. Datos del deportista</th>
+          </tr>
+          <tr>
+            <th><label for="nombre">Nombre *</label></th>
+            <td><input type="text" id="nombre" name="nombre" required></td>
+            <th rowspan="3"><label for="foto">Fotografía</label></th>
+            <td rowspan="3">
+              <input type="file" id="foto" name="foto" accept="image/*">
+              <p>Tamaño carné, formato JPG o PNG.</p>
+            </td>
+          </tr>
+          <tr>
+            <th><label for="apellidos">Apellidos *</label></th>
+            <td><input type="text" id="apellidos" name="apellidos" required></td>
+          </tr>
+          <tr>
+            <th><label for="nacimiento">Fecha de nacimiento *</label></th>
+            <td><input type="date" id="nacimiento" name="nacimiento" required></td>
+          </tr>
+          <tr>
+            <th><label for="telefono">Teléfono *</label></th>
+            <td><input type="tel" id="telefono" name="telefono" placeholder="600 000 000" pattern="[0-9]{9}" required></td>
+            <th><label for="correo">Correo electrónico</label></th>
+            <td><input type="email" id="correo" name="correo" placeholder="nombre@correo.es"></td>
+          </tr>
+          <tr>
+            <th><label for="direccion">Dirección</label></th>
+            <td colspan="3"><input type="text" id="direccion" name="direccion" placeholder="Calle, número, localidad"></td>
+          </tr>
+        </tbody>
+
+        <!-- ========== 2. CONTACTO DE EMERGENCIA ========== -->
+        <tbody>
+          <tr>
+            <th colspan="4" class="seccion">2. Contacto en caso de emergencia</th>
+            </tr>
+            <tr> 
+            <th><label>Persona de contacto*</label></th>
+            <td colspan="3"><input type="text" id="persona" name="persona" required>P</td>
+            </tr>
+            <tr>
+            <th><label for="telefono">Teléfono*</label></th>
+            <td><input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}" required></td>
+            <th><label for="Relación">Relación*</label></th>
+            <td>
+              <select id="Relación" name="Relación" required>
+                <option value="">-- Selecciona --</option>
+                <option value="madre">Madre</option>
+                <option value="padre">Padre</option>
+                <option value="Tutor/a legal">Tutor/a legal</option>
+                <option value="Otro familiar">Otro familiar</option>
+              </select>
+            </td>
+          </tr>
+          <!--
+            TODO 1 · Completa esta sección con DOS filas (ver apartado 1 del examen).
+          -->
+        </tbody>
+
+        <tbody>
+          
+          <tr>
+            <th colspan="4" class="seccion">3. Actividad deportiva</th>
+            </tr>
+            <tr>
+            <th><label for="Instrumento">Instrumento</label></th>
+            <td>
+              <select id="Deporte" name="Deporte">
+                <option value="">-- Selecciona --</option>
+                <optgroup label="Deportes de equipo">
+                  <option value="Fútbol sala">Fútbol sala</option>
+                  <option value="Baloncesto">Baloncesto</option>
+                  <option value="Voleibol">Voleibol</option>
+                  <option value="Balonmano">Balonmano</option>
+                </optgroup>
+                <optgroup label="VDeportes de raqueta">
+                  <option value="Tenis">Tenis</option>
+                  <option value="Pádel">Pádel</option>
+                  <option value="Bádminton">Bádminton</option>
+                </optgroup>
+                <optgroup label="Deportes individuales">
+                  <option value="Atletismo ">Atletismo</option>
+                  <option value="Judo">Natación</option>
+                  <option value="Judo">Judo</option>
+                </optgroup>
+              </select>
+            </td>
+            <th><label for="años">Años de práctica</label></th>
+            <td><input type="number" id="años" name="años" min="0" max="20" value="0"></td>
+          </tr>
+          <tr>
+            <th><label>Nivel</label></th>
+            <td>
+              <label><input type="radio" id="Iniciación" name="Nivel" value="Iniciación">Iniciación</label><br>
+              <label><input type="radio" id="Medio" name="Nivel" value="Medio">Medio</label><br>
+              <label><input type="radio" id="Avanzado" name="Nivel" value="Avanzado">Avanzado</label><br> 
+              
+              <th rowspan="2"><label>Observaciones médicas</label></th>
+            <td rowspan="2">
+              <textarea id="observaciones" name="observaciones" rows="5" maxlength="300" placeholder="Indica cualquier información que debamos conocer (necesidades especiales, alergías, etc.)"></textarea>
+            </td>
+          </tr>
+          </tr>
+          <tr>
+            <th><label>¿Ha competido antes?</label></th>
+            <td> 
+            <label><input type="radio" id="deporte_si" name="deporte" value="si">Sí</label>
+            <label><input type="radio" id="ideporte_no" name="deporte" value="no">No</label>
+            </td>
+            </tr>
+          <tr>
+            <th><label>Días de entrenamiento</label></th>
+            <td colspan="3">
+              <label><input type="checkbox" id="Lunes" name="Horario" value="Lunes">Lunes</label>
+              <label><input type="checkbox" id="Martes" name="Horario" value="Martes">Martes</label>
+              <label><input type="checkbox" id="Miércoles" name="Horario" value="Miércoles">Miércoles</label>
+              <label><input type="checkbox" id="Jueves" name="Horario" value="Jueves">Jueves</label>
+              <label><input type="checkbox" id="Viernes" name="Horario" value="Viernes">Viernes</label>
+              
+            </td>
+          </tr>
+
+          <tr>
+            <th><label for="talla">Talla de camiseta</label></th>
+            <td>
+              <select id="Talla de camiseta" name="Talla de camiseta" required>
+                <option value="">-- Selecciona --</option>
+                <option value="8">8</option>
+                <option value="10">10</option>
+                <option value="12">12</option>
+                <option value="14">14</option>
+                <option value="S">S</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+              </select>
+            </td>
+            <th><label for="inicio">Fecha de inicio*</label></th>
+            <td><input type="date" id="inicio" name="inicio" required></td>
+          </tr>
+        </tbody>
+        <tbody>
+            <tr>
+            <th colspan="4" class="seccion">4. Autorizaciones</th>
+          </tr>
+          <tr>
+            <td colspan="4">
+              <label><input type="checkbox" id="Datos" name="datos" value="Datos" required>He leído y acepto el tratamiento de mis datos personales por parte del Ayuntamiento.*</label><br>
+              <label><input type="checkbox" id="Datos" name="datos" value="Datos" required> Declaro que el deportista no padece ninguna enfermedad que le impida practicar deporte.*</label><br>
+              <label><input type="checkbox" id="Datos" name="datos" value="Datos"> Autorizo el uso de fotografías tomadas en entrenamientos y competiciones.</label><br>
+            </td>
+          </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="4">
+                <button type="submit">Enviar inscripción</button>
+                <button type="reset">Borrar datos</button>
+              </td>
+            </tr>
+            </tfoot>
+        <!-- ========== 3. ACTIVIDAD DEPORTIVA ========== -->
+        <!--
+          TODO 2 · Crea un nuevo <tbody> con la cabecera "3. Actividad deportiva" y la Fila A
+                   (deporte y años de práctica). Ver apartado 2 del examen.
+
+          TODO 3 · Filas B y C: nivel, observaciones médicas (¡ocupa DOS filas!)
+                   y "¿Ha competido antes?". Ver apartado 3 del examen.
+
+          TODO 4 · Filas D y E: días de entrenamiento, talla de camiseta y
+                   fecha de inicio. Ver apartado 4 del examen.
+        -->
+
+        <!-- ========== 4. AUTORIZACIONES ========== -->
+        <!--
+          TODO 5 · Crea un <tbody> con la cabecera "4. Autorizaciones" y una única celda
+                   de 4 columnas con tres casillas. Ver apartado 5 del examen.
+        -->
+
+        <!-- ========== BOTONES ========== -->
+        <!--
+          TODO 6 · Crea un <tfoot> con los botones de envío y borrado. Ver apartado 6 del examen.
+        -->
+      </table>
+    </form>
+  </main>
+
+  <footer>
+    <p>Los campos marcados con * son obligatorios.</p>
+    <p>Concejalía de Deportes · Ayuntamiento de Navalmoral de la Mata</p>
+  </footer>
+
+</body>
+</html>

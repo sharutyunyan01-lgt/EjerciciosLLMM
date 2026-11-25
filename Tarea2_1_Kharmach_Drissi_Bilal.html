@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<!--
+  TAREA UT2 · Formularios dentro de tablas
+  Escuela Municipal de Musica de Navalmoral de la Mata
+  Alumno/a: Bilal Kharmach Drissi
+  Completa los bloques marcados con TODO siguiendo el modelo de la seccion 1.
+-->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ficha de inscripcion de la Escuela Municipal de Musica de Navalmoral de la Mata">
+  <title>Inscripcion · Escuela Municipal de Musica de Navalmoral de la Mata</title>
+
+  <!-- ESTILO PROPORCIONADO POR EL PROFESOR: NO ES NECESARIO MODIFICARLO -->
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f1ea;
+      color: #2b2b2b;
+      margin: 0;
+      padding: 20px;
+    }
+    header, footer {
+      text-align: center;
+    }
+    header h1 {
+      color: #7a1f2b;
+      margin-bottom: 4px;
+    }
+    header p {
+      margin-top: 0;
+      color: #555555;
+    }
+    table {
+      width: 900px;
+      margin: 0 auto;
+      border-collapse: collapse;
+      background-color: #ffffff;
+    }
+    caption {
+      font-size: 1.3em;
+      font-weight: bold;
+      padding: 10px;
+      color: #7a1f2b;
+    }
+    th, td {
+      border: 1px solid #c9b8a4;
+      padding: 8px;
+      vertical-align: top;
+    }
+    th {
+      background-color: #f3e6d8;
+      text-align: left;
+      width: 22%;
+    }
+    th.seccion {
+      background-color: #7a1f2b;
+      color: #ffffff;
+      font-size: 1.1em;
+    }
+    tfoot td {
+      text-align: center;
+      background-color: #f3e6d8;
+    }
+    input[type="text"], input[type="email"], input[type="tel"],
+    input[type="date"], select, textarea {
+      width: 95%;
+      padding: 4px;
+      font-family: inherit;
+    }
+    button {
+      padding: 8px 20px;
+      margin: 4px;
+      font-size: 1em;
+    }
+    footer {
+      margin-top: 20px;
+      font-size: 0.85em;
+      color: #555555;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Escuela Municipal de Música</h1>
+    <p>Navalmoral de la Mata · Ficha de inscripción de alumnado</p>
+  </header>
+
+  <main>
+    <form action="#" method="post" enctype="multipart/form-data">
+      <table>
+        <caption>Inscripción · Curso 2026/2027</caption>
+
+        <!-- ========== 1. DATOS DEL ALUMNO/A (SECCIÓN DE EJEMPLO, YA RESUELTA) ========== -->
+        <tbody>
+          <tr>
+            <th colspan="4" class="seccion">1. Datos del alumno/a</th>
+          </tr>
+          <tr>
+            <th><label for="nombre">Nombre *</label></th>
+            <td><input type="text" id="nombre" name="nombre" required></td>
+            <th rowspan="3"><label for="foto">Fotografía</label></th>
+            <td rowspan="3">
+              <input type="file" id="foto" name="foto" accept="image/*">
+              <p>Tamaño carné, formato JPG o PNG.</p>
+            </td>
+          </tr>
+          <tr>
+            <th><label for="apellidos">Apellidos *</label></th>
+            <td><input type="text" id="apellidos" name="apellidos" required></td>
+          </tr>
+          <tr>
+            <th><label for="nacimiento">Fecha de nacimiento *</label></th>
+            <td><input type="date" id="nacimiento" name="nacimiento" required></td>
+          </tr>
+          <tr>
+            <th><label for="telefono">Teléfono *</label></th>
+            <td><input type="tel" id="telefono" name="telefono" placeholder="600 000 000" pattern="[0-9]{9}" required></td>
+            <th><label for="correo">Correo electrónico</label></th>
+            <td><input type="email" id="correo" name="correo" placeholder="nombre@correo.es"></td>
+          </tr>
+          <tr>
+            <th><label for="direccion">Dirección</label></th>
+            <td colspan="3"><input type="text" id="direccion" name="direccion" placeholder="Calle, número, localidad"></td>
+          </tr>
+        </tbody>
+
+        <!-- ========== 2. DATOS DEL TUTOR LEGAL ========== -->
+        <tbody>
+          <tr>
+            <th colspan="4" class="seccion">2. Padre, madre o tutor legal (solo menores de edad)</th>
+          </tr>
+          <tr>
+            <th><label for="tutor">Nombre y apellidos</label></th>
+            <td colspan="3"><input type="text" id="tutor" name="tutor" placeholder="Nombre y apellidos"></td>
+          </tr>
+          <tr>
+            <th><label for="telefono">Teléfono *</label></th>
+            <td><input type="tel" id="telefono" name="telefono" placeholder="600 000 000" pattern="[0-9]{9}" required></td>
+            <th><label for="parentesco">Parentesco</label></th>
+            <td>
+              <select id="parentesco" name="parentesco">
+                <option value="">-- Selecciona --</option>
+                <option value="madre">Madre</option>
+                <option value="padre">Padre</option>
+                <option value="Tutor/a legal">Tutor/a legal</option>
+              </select>
+            </td>
+          </tr>
+          <!--
+            TODO 2 · Completa esta sección con DOS filas:
+              Fila A: "Nombre y apellidos" -> un campo de texto que ocupe las 3 columnas restantes (colspan).
+              Fila B: "Teléfono" (campo tel, 9 cifras con pattern)  |  "Parentesco" -> lista desplegable
+                      (select) con las opciones: -- Selecciona --, Madre, Padre, Tutor/a legal.
+            Recuerda: cada etiqueta en un <th> con <label for="...">, cada control en un <td> con su id y name.
+          -->
+        </tbody>
+        <tbody>
+          <tr>
+            <th colspan="4" class="seccion">3. Formación musical</th>
+          </tr>
+          <tr>
+            <th><label>Modalidad *</label></th>
+            <td colspan="3">
+            <label><input type="radio" id="Música" name="Modalidad" value="Música">Música y movimiento (4-7 años)</label><br>
+            <label><input type="radio" id="Lenguaje" name="Modalidad" value="Lenguaje">Lenguaje musical</label><br>
+            <label><input type="radio" id="Instrumento" name="Modalidad" value="Instrumento">Lenguaje musical + instrumento</label><br>
+            <label><input type="radio" id="Adultos" name="Modalidad" value="Adultos">Adultos</label><br>
+            </td>
+          </tr>
+          <tr>
+            <th><label for="Instrumento">Instrumento</label></th>
+            <td>
+              <select id="Instrumento" name="Instrumento">
+                <option value="">-- Ninguno --</option>
+                <optgroup label="Cuerda">
+                  <option value="Violín">Violín</option>
+                  <option value="Violonchelo">Violonchelo</option>
+                  <option value="Guitarra">Guitarra</option>
+                </optgroup>
+                <optgroup label="Viento madera">
+                  <option value="Flauta travesera">Flauta travesera</option>
+                  <option value="Clarinete">Clarinete</option>
+                  <option value="Saxofón">Saxofón</option>
+                </optgroup>
+                <optgroup label="Viento metal">
+                  <option value="Trompeta">Trompeta</option>
+                  <option value="Trombón">Trombón</option>
+                </optgroup>
+                <optgroup label="Percusión y teclado">Percusión, Piano</optgroup>
+              </select>
+            </td>
+            <th><label for="años">Años de estudio previos</label></th>
+            <td><input type="number" id="años" name="años" min="0" max="15" value="0"></td>
+          </tr>
+          <tr>
+            <th><label>¿ Tiene instrumento propio ?</label></th>
+            <td>
+            <label><input type="radio" id="instrumento_si" name="instrumento_propio" value="si">Sí</label>
+            <label><input type="radio" id="instrumento_no" name="instrumento_propio" value="no">No</label>
+            </td>
+            <th><label>Agrupaciones de interés</label></th>
+            <td>
+              <label><input type="checkbox" id="Banda" name="Agrupaciones" value="Banda">Banda municipal</label><br>
+              <label><input type="checkbox" id="Coro" name="Agrupaciones" value="Coro">Coro</label><br>
+              <label><input type="checkbox" id="Orquesta" name="Agrupaciones" value="Orquesta">Orquesta de cuerda</label><br>
+              <label><input type="checkbox" id="Combo" name="Agrupaciones" value="Combo">Combo de música moderna</label><br>           
+          </tr>
+          <tr>
+            <th><label>Horario preferido</label></th>
+            <td colspan="3">
+              <label><input type="checkbox" id="Horario" name="Horario" value="Horario">Lunes y miércoles(tarde)</label>
+              <label><input type="checkbox" id="Horario" name="Horario" value="Horario">Martes y jueves(tarde)</label><br>
+              <label><input type="checkbox" id="Horario" name="Horario" value="Horario">Viernes(tarde)</label>
+              <label><input type="checkbox" id="Horario" name="Horario" value="Horario">Sábado(mañana)</label>
+            </td>
+          </tr>
+          <tr>
+            <th><label>Observaciones</label></th>
+            <td colspan="3">
+              <textarea id="observaciones" name="observaciones" rows="4" maxlength="500" placeholder="Indica cualquier información que debamos conocer (necesidades especiales, alergías, etc.)"></textarea>
+            </td>
+          </tr>
+        <!-- ========== 3. FORMACIÓN MUSICAL ========== -->
+        <!--
+          TODO 3 · Crea un nuevo <tbody> con la fila de cabecera "3. Formación musical"
+                   (th con colspan="4" y class="seccion") y estas filas:
+            Fila A: "Modalidad *" -> 4 botones de opción (radio, mismo name, obligatorio), ocupando 3 columnas:
+                    Música y movimiento (4-7 años) / Lenguaje musical / Lenguaje musical + instrumento / Adultos
+            Fila B: "Instrumento" -> select agrupado con <optgroup>:
+                       Cuerda: Violín, Violonchelo, Guitarra
+                       Viento madera: Flauta travesera, Clarinete, Saxofón
+                       Viento metal: Trompeta, Trombón
+                       Percusión y teclado: Percusión, Piano
+                    | "Años de estudio previos" -> campo numérico entre 0 y 15, valor inicial 0.
+            Fila C: "¿Tiene instrumento propio?" -> radio Sí / No (No marcado por defecto)
+                    | "Agrupaciones de interés" -> casillas: Banda municipal, Coro,
+                      Orquesta de cuerda, Combo de música moderna.
+            Fila D: "Horario preferido" -> casillas (3 columnas): Lunes y miércoles (tarde),
+                    Martes y jueves (tarde), Viernes (tarde), Sábado (mañana).
+            Fila E: "Observaciones" -> área de texto de 4 filas, máximo 500 caracteres,
+                    con texto de ayuda (placeholder), ocupando 3 columnas.
+        -->
+          </tbody>
+          <tbody>
+            <tr>
+            <th colspan="4" class="seccion">4. Autorizaciones</th>
+          </tr>
+          <tr>
+            <td colspan="4">
+              <label><input type="checkbox" id="Datos" name="datos" value="Datos">He leído y acepto el tratamiento de mis datos personales por parte del Ayuntamiento. *</label><br>
+              <label><input type="checkbox" id="Datos" name="datos" value="Datos"> Autorizo el uso de fotografías en audiciones y conciertos.</label><br>
+            </td>
+          </tr>
+        <!-- ========== 4. AUTORIZACIONES ========== -->
+        <!--
+          TODO 4 · Crea un <tbody> con la cabecera "4. Autorizaciones" y UNA fila con una sola celda
+                   que ocupe las 4 columnas, con dos casillas:
+                   - Aceptación del tratamiento de datos personales (OBLIGATORIA).
+                   - Autorización para el uso de fotografías en audiciones y conciertos (opcional).
+        -->
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="4">
+                <button type="submit">Enviar inscripción</button>
+                <button type="reset">Borrar datos</button>
+              </td>
+            </tr>
+        <!-- ========== BOTONES ========== -->
+        <!--
+          TODO 5 · Crea un <tfoot> con una fila y una celda que ocupe las 4 columnas, con dos botones:
+                   "Enviar inscripción" (envía el formulario) y "Borrar datos" (lo limpia).
+        -->
+         </tfoot>
+      </table>
+    </form>
+  </main>
+
+  <footer>
+    <p>Los campos marcados con * son obligatorios.</p>
+    <p>Escuela Municipal de Música · Ayuntamiento de Navalmoral de la Mata</p>
+  </footer>
+
+</body>
+</html>

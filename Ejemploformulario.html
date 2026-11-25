@@ -1,164 +1,108 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejemplo Formulario</title>
+    <title>Formulario de pedido</title>
 </head>
 <body>
-    
-    <h1 style="text-align: center;">Formularios</h1>
-    <table style="border:2px solid black; font-size: 20px;
-    margin-left:auto; margin-right: auto;">
-    <form action="manejador.html" enctype="multipart/form-data"
-    method="post" name="formtipos" id="formulario">   
-    <tr>
-        <td>
-            <p>
-                <label for="nombre">Nombre:</label>
-                <input type="text" name="nombre" maxlength="20">
-            </p>
-        </td>
-    </tr>
-        <tr>
-            <td>
-                <h3>Edades</h3>
-            <p>
-                <label>
-                    <input type="radio" name="etapa" id="menos20" value="joven" cheked>Menos 20 años
-                </label>
-            </p>
-             <p>
-                <label>
-                    <input type="radio" name="etapa" id="21-40" value="adulto">Entre 21 y 40 años
-            </p>
-            <p>
-                <label>
-                    <input type="radio" name="etapa" id="41-60" value="maduro">Entre 41 y 60 años
-            </p>
-            <p>
-                <label>
-                    <input type="radio" name="etapa" id="61-80" value="anciano" cheked>Entre 61 y 80 años
-            </p>
-            <p>
-                <label>
-                    <input type="radio" name="etapa" id="mas80" value="achacoso" >Más de 80 años
-                    </label>
-            </p>
-        
-        </td>
-        <td>
-            <p>
-                
-                <strong>Aficiones:</strong>
-            </p>
-            
-            <p>
-                <label for="andarin">
-                <input type="checkbox" name="andar" 
-                id="andarin" value="si" form="formulario">Senderismo</label>
-            </p>
-            <p>
-                <label for="lector">
-                <input type="checkbox" name="leer" 
-                id="lector" value="si" form="formulario">Lectura</label>
-            </p>
-            <p>
-                <label for="turista">
-                <input type="checkbox" name="turismo" 
-                id="turista" value="si" form="formulario">Turismo</label>
-            </p>
-            <p>
-                <label for="cinefilo">
-                <input type="checkbox" name="cine" 
-                id="cinefilo" value="si" form="formulario">Cine</label>
-            </p>
-            <p>
-                <label for="fotografo">
-                <input type="checkbox" name="fotografia" 
-                id="fotografo" value="si" form="formulario">Fotografía</label>
-            </p>
-        </td>
-    </tr>
-    <tr>
-        <td>
-            <p>
-                <h3>Introduce la fecha:</h3>
-            </p>
-            <p><labe for=fechal><input type="date" 
-                name="fecha" id="fecha" value="2026-01-01"></label>
-            </p>
-        </td>
-        <td>
-            <p>
-                <h3>Selecciona color:</h3>
-            </p>
-            <p>
-                <input type="color" name="colorido" 
-                id="color" value="#4e4e4e">
-            </p>
-        </td>
-        <td>
-            <p>
-                <h3>Rango de valores</h3>
-            </p>
-            <p>
-                <input id=rango name="valoresrango"
-                type="range" value="50" min="1" max="100" step="10">
-            </p>
-        </td>
-        <td>
-            <p>
-                <h3>Selecciona fichero:</h3>
-            </p>
-            <p>
-               <input type="file" id="fichero" name="selfichero" accept=".doc,.pdf,.docx">  
-            </p>
-        </td>
-    </tr>
-    <tr>
-        <td>
-            <label for="micajatexto">Escribe texto:</label>
-            <textarea name="cajatexto" id="micajatexto" rows="5" cols="20"></textarea>
-        </td>
-        <td>
-            <select name="pais" id="paises">
-                <option value="es">España</option>
-                <option value="pt">Portugal</option>
-                <option value="fr">Francia</option>
-                <option value="lx">Luxemburgo</option>
-            </select>
-        </td>
-    </tr>
-    <tr>
-        <td>
+
+    <h1>INDUSTRIAS EXTREMEÑAS S.A.</h1>
+
+    <form>
+
+        <fieldset>
+            <legend>FORMULARIO DE PEDIDO</legend>
+
+            <h3>Paso 1. Identificación</h3>
+
             <fieldset>
-                <legend>Concesionarios</legend>
-                <p><label for="coches" ><strong>selecciona un coche:</strong></label></p>
-                <p><select name="selcoches" id="coches">
-                    <optgroup label="Berlinas">
-                        <option value="1">Volvo</option>
-                        <option value="2">Mercedes</option>
-                        <option value="3">Audi</option>
-                    </optgroup>
-                    <optgroup label="SUV">
-                        <option value="4">Toyota Rav4</option>
-                        <option value="5">Renault</option>
-                        <option value="6">Mazda</option>
-                    </optgroup>
-                </select></p>
+                <legend>Datos del Cliente</legend>
+
+                Correo electrónico:
+                <input type="email" required>
+                  
+                Contraseña:
+                <input type="password" minlength="6" required>
+                  
+                (Longitud mínima: 6 caracteres)
             </fieldset>
-        </td>
-    </tr>
-    <tr>
-        <td style="text-align: center;">
-            <input type="submit" id="enviar" form="formulario">
-        </td>
-        <td style="text-align: center;">
-            <input type="reset"  id="reiniciar" form="formulario">
-        </td>
-    </tr>
-    </form> 
-</table>
+
+              
+            <fieldset>
+                <legend>Tipo de Cliente</legend>
+
+                <input type="radio" name="cliente" checked>
+                Particular
+
+                <input type="radio" name="cliente">
+                Asociación
+
+                <input type="radio" name="cliente">
+                Empresa
+            </fieldset>
+
+            <h3>Paso 2. Pedido</h3>
+
+            <fieldset>
+                <legend>Datos del Producto</legend>
+
+                Producto:
+
+                <select size="5">
+                    <optgroup label="Armaduras">
+                        <option>AR001 Oro Reluciente</option>
+                        <option>AR002 Plata Pulida</option>
+                        <option>AR003 Bronce Reforzado</option>
+                    </optgroup>
+
+                    <optgroup label="Extras">
+                        <option>EX001 Escudo</option>
+                        <option>EX002 Invisibilidad</option>
+                    </optgroup>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>Información de interés</legend>
+
+                Comentarios:  
+
+                <textarea rows="5" cols="45"
+                    placeholder="Escriba aquí sus comentarios"></textarea>
+
+                <input type="checkbox" checked>
+                Acepto recibir información publicitaria
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Datos de Envío</legend>
+                Dirección:
+                <input type="text">
+                  
+                Ciudad:
+                <input type="text">
+                  
+                Código Postal:
+                <input type="text">
+            </fieldset>
+
+            <fieldset>
+                <legend>Datos Bancarios</legend>
+
+                Nombre de la entidad:
+                <input type="text">
+                  
+                Nº de cuenta:
+                <input type="text">
+            </fieldset>
+   
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Borrar">
+
+        </fieldset>
+
+    </form>
+
 </body>
-</html>
+</html
