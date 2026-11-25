@@ -1,29 +1,67 @@
-header{
-    font-size:60px ;
-    color:rgb(9, 9, 153);
-}
-h2 + p {
-    font-size:48px;
-    color:rgb(138, 0, 0);
-}
-h1, footer{
-    font-size: 48px;
-    color:rgb(2, 2, 167);
-}
-section p {
-    font-size: 36px;
-    color:rgb(255, 145, 0);
-}
-main p {
-    font-size:24px;
-    color:rgb(14, 226, 14);
-}
-h2 + p {
-    font-size:48px;
-    color:rgb(138, 0, 0);
-}
-h3 ~ p {
-    font-size:412x;
-    color:rgb(138, 0, 0);
+* {
+    font-size: 14px;
 }
 
+header {
+    font-size: 60px;
+    color: #0d04bf;
+}
+
+
+h2 + p {
+    font-size: 48px;
+    color:#f20694;
+}
+
+
+h1, footer {
+    font-size: 48px;
+    color: #0000ff;
+}
+
+section p {
+    font-size: 36px;
+    color: #ff8000;
+}
+
+main p {
+    font-size: 24px;
+    color: #00ff00;
+}
+
+
+h3 ~ p {
+    font-size: 30px;
+    color: #ff8080;
+}
+
+.fondoazul {
+    background-color: aqua;
+}
+
+#cabeceraprincipal {
+    color:chocolate ;
+    font-size: 25px;
+}
+
+p[name]{
+    font-size: 8px;
+}
+
+p[name="pcabecera"]{
+    color:red;
+}
+
+p[name~="par"]{
+    color:red;
+}
+
+p[name^="pm"]{
+    color:green;
+}
+p[name$="al"]{
+    color:greenyellow;
+}
+p[name*="fin"]{
+    color:blue;
+}
