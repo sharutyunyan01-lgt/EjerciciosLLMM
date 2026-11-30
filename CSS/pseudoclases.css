@@ -2,7 +2,7 @@
         div {
             margin: 10px;
             padding: 10px;
-            border: 2px solid black;
+            border: 6px solid black;
         }
 
         ul {
@@ -32,13 +32,33 @@
         }
 
         /* :only-child → único hijo */
-        p:only-child {
-            color: white;
+        p:only-child{
+            color: rgb(34, 29, 29);
             background-color: purple;
             padding: 5px;
         }
 
         /* :not(selector) → selecciona todo lo que no coincide con selector */
         li:not(:first-child):not(:last-child) {
-            background-color: lightgray;
+            background-color: rgb(241, 44, 44);
         }
+        
+        #caja p:not(:first-child):not(:last-child) {
+            background-color:gold;
+        }
+        
+        div:nth-child(2) h2{
+            color:red;
+        }
+
+        a:link {
+            color:brown; text-decoration: none;
+        }
+        a:visited{
+            color:violet;
+            text-decoration: underline;
+        }
+        a:hover{
+            background-color: green;
+        }
+
